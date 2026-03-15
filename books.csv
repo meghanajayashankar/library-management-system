@@ -1,0 +1,112 @@
+BOOK TITLE,AUTHOR,GENRE,TOTAL,AVAILABLE
+Me Before You , Jojo Moyes,Romance,10,9
+The Fault in Our Stars ,John Green,Romance,10,9
+The Unhoneymooners ,Christina Lauren,Romance,10,8
+The Hating Game,Sally Thorne,Romance,10,10
+People We Meet on Vacation ,Emily Henry,Romance,10,10
+Twisted Love,Ana Huang,Romance,10,10
+Twisted Games,Ana Huang,Romance,10,9
+Twisted Hate,Ana Huang,Romance,10,9
+Twisted Lies,Ana Huang,Romance,10,10
+King of Wrath,Ana Huang,Romance,10,10
+King of Greed,Ana Huang,Romance,10,10
+King of Pride,Ana Huang,Romance,10,10
+King of Sloth,Ana Huang,Romance,10,10
+King of Sin,Ana Huang,Romance,10,10
+The Great Game,Peter Hopkirk,Historical,10,10
+The Bromance Book Club ,Lyssa Kay Adams,Romance,10,10
+The Love Hypothesis,Ali Hazelwood,Romance,10,9
+Beach Read ,Emily Henry,Romance,10,8
+ The Seven Husbands of Evelyn Hugo,Taylor Jenkins Reid,Romance,10,9
+"Red, White & Royal Blue",Casey McQuiston,Romance,10,9
+"Love, theoretically",Ali Hazelwood,Romance,10,10
+Angels & Demons,Dan Brown,Thriller,10,9
+The Da Vinci Code,Dan Brown,Thriller,10,9
+The Lost Symbol,Dan Brown,Thriller,10,10
+Inferno,Dan Brown,Thriller,10,7
+Murder on the Orient Express,Agatha Christie,Thriller,10,9
+The ABC Murders,Agatha Christie,Thriller,10,9
+Origin,Dan Brown,Thriller,10,10
+Five Little Pigs,Agatha Christie,Thriller,10,10
+Verity,Colleen Hoover,Thriller,10,8
+Death on the Nile,Agatha Christie,Thriller,10,10
+And Then There Were None,Agatha Christie,Thriller,10,10
+To Kill a Mockingbird ,Harper Lee,Classics,10,10
+Great Expectations ,Charles Dickens,Classics,10,10
+1984,George Orwell,Classics,10,10
+Wuthering Heights,Emily Brontë,Classics,10,10
+The Great Gatsby,F. Scott Fitzgerald,Classics,10,10
+Little Women,Louisa May Alcott,Classics,10,10
+The Picture of Dorian Gray,Oscar Wilde,Classics,10,10
+Frankenstein , Mary Shelley,Classics,10,10
+Crime and Punishment ,Fyodor Dostoevsky,Classics,10,10
+The Brothers Karamazov,Fyodor Dostoevsky,Classics,10,10
+Pride and Prejudice,Jane Austen,Classics,10,10
+The Merchant Of Venice,William Shakespeare,Classics,10,10
+Macbeth,William Shakespeare,Classics,10,10
+Hamlet,William Shakespeare,Classics,10,10
+Romeo & Juliet,William Shakespeare,Classics,10,10
+Othello,William Shakespeare,Classics,10,10
+The Two Gentlemen Of Verona,William Shakespeare,Classics,10,10
+The Shining ,Stephen King,Horror,10,10
+It ,Stephen King,Horror,10,10
+Pet Sematary,Stephen King,Horror,10,10
+Bird Box ,Josh Malerman,Horror,10,10
+The Silence of the Lambs ,Thomas Harris,Horror,10,10
+The Exorcist ,William Peter Blatty,Horror,10,10
+The Amityville Horror,Jay Anson,Horror,10,10
+Gone Girl,Gillian Flynn,Psychological Thriller,10,10
+The Girl on the Train ,Paula Hawkins,Psychological Thriller,10,10
+The Silent Patient,Alex Michaelides,Psychological Thriller,10,10
+Shutter Island,Dennis Lehane,Psychological Thriller,10,10
+The Woman in the Window, A.J. Finn,Psychological Thriller,10,10
+The Girl with the Dragon Tattoo,Stieg Larsson,Psychological Thriller,10,10
+Before I Go to Sleep ,S.J. Watson,Psychological Thriller,10,10
+The Couple Next Door,Shari Lapena,Psychological Thriller,10,10
+Behind Closed Doors,B.A. Paris,Psychological Thriller,10,10
+The Good Girl,Mary Kubica,Psychological Thriller,10,10
+Sapiens: A Brief History of Humankind ,Yuval Noah Harari,Non-Fiction,10,10
+Educated,Tara Westover,Non-Fiction,10,10
+The Diary of a Young Girl ,Anne Frank,Non-Fiction,10,10
+Atomic Habits ,James Clear,Non-Fiction,10,10
+Man’s Search for Meaning ,Viktor E. Frankl,Non-Fiction,10,10
+The Immortal Life of Henrietta Lacks ,Rebecca Skloot,Non-Fiction,10,10
+The Subtle Art of Not Giving a F*ck ,Mark Manson,Non-Fiction,10,10
+The Power of Habit ,Charles Duhigg,Non-Fiction,10,10
+I Am Malala ,Malala Yousafzai,Non-Fiction,10,10
+The Art of War ,Sun Tzu,Non-Fiction,10,10
+The Rise and Fall of the Third Reich,William L. Shirer,Historical,10,10
+The Guns of August,Barbara W. Tuchman,Historical,10,10
+The Second World War, Antony Beevor,Historical,10,10
+The Romanovs,Simon Sebag Montefiore,Historical,10,10
+Genghis Khan and the Making of the Modern World ,Jack Weatherford,Historical,10,10
+Team of Rivals,Doris Kearns Goodwin,Historical,10,10
+The Crusades: The Authoritative History,Thomas Asbridge,Historical,10,10
+The Other Side of Silence ,Urvashi Butalia,Historical,10,10
+SPQR: A History of Ancient Rome,Mary Beard,Historical,10,10
+The Anarchy ,William Dalrymple,Historical,10,10
+The Age of Empire,Eric Hobsbawm,Historical,10,10
+Kafka on the Shore,Haruki Murakami,Magical Realism,10,10
+The Wind-Up Bird Chronicle,Haruki Murakami,Magical Realism,10,10
+1Q84,Haruki Murakami,Magical Realism,10,10
+A Wild Sheep Chase,Haruki Murakami,Magical Realism,10,10
+Dance Dance Dance,Haruki Murakami,Magical Realism,10,10
+After Dark,Haruki Murakami,Magical Realism,10,10
+Killing Commendatore,Haruki Murakami,Magical Realism,10,10
+The Strange Library,Haruki Murakami,Magical Realism,10,10
+Norwegian Wood,Haruki Murakami,Romance,10,10
+Why Nations Fail,Daron Acemoglu & James A. Robinson,Non-Fiction,10,10
+In Cold Blood,Truman Capote,Thriller,10,10
+"Thinking, Fast and Slow ",Daniel Kahneman,Non-Fiction,10,10
+Think Python: How to Think Like a Computer Scientist,Allen B. Downey,Educational,10,10
+Fundamentals of Python Programming,Richard L. Halterman,Educational,10,10
+Automate the Boring Stuff with Python,Al Sweigart,Educational,10,10
+Basic Electrical and Electronics Engineering,S.K Bhattacharya,Educational,10,10
+Basic Electrical Engineering,D. C. Kulshreshta,Educational,10,10
+Special Electrical Machines,E G Janardanan,Educational,10,10
+Advanced Engineering Mathematics,R.K. Jain,Educational,10,10
+Basic Mechanical Engineering,Pravin Kumar,Educational,10,10
+Basic and Applied Thermodynamics,P K Nag,Educational,10,10
+Non-Conventional Energy Sources,G.D Rai,Educational,10,10
+Theory of Machines,S S Rattan,Educational,10,10
+Concepts of Modern Physics,Arthur Beiser,Educational,10,10

@@ -1,0 +1,23 @@
+SRN,NAME OF THE BOOK,NAME OF THE AUTHOR ,DATE OF ISSUE,DUE DATE,DATE OF RETURN,STATUS              , FINE , FINE STATUS ,PASSWORD
+PES2UG24CS1034,The Unhoneymooners,Christina Lauren,05-12-2024,20-12-2024,20-12-2024,Returned,, NA ,A9tX4p
+PES2UG24EC5621,Twisted Love,Ana Huang,05-12-2024,20-12-2024,20-12-2024,Returned,, NA ,mQ72Lf
+PES2UG24AI4478,The Da Vinci Code,Dan Brown,05-12-2024,20-12-2024,20-12-2024,Returned,, NA ,Zp8rK1
+PES2UG24CS1034,Beach Read,Emily Henry,11-12-2024,26-12-2024,30-12-2024,Returned Late,Rs.40, Paid ,A9tX4p
+PES2UG24EC2305,Verity,Colleen Hoover,11-12-2024,26-12-2024,26-12-2024,Returned,, NA ,H4wS9q
+PES2UG24CS7742,Twisted Games,Ana Huang,15-12-2024,30-12-2024,30-12-2024,Returned,, NA ,tR3mP7
+PES2UG24AI9186,Me Before You,Jojo Moyes,16-12-2024,31-12-2024,31-12-2024,Returned,, NA ,K8xD2f
+PES2UG24EC7742,Angels & Demons,Dan Brown,16-12-2024,31-12-2024,02-01-2025,Returned Late,Rs.20, Paid ,sL9cQ5
+PES2UG24CS4829,Twisted Love,Ana Huang,18-12-2024,02-01-2025,05-01-2025,Returned Late,Rs.30, Paid ,P7uWk2
+PES2UG24EC3071,"Red, White & Royal Blue",Casey McQuiston,18-12-2024,02-01-2025,02-01-2025,Returned,, NA ,gE4vN8
+PES2UG24AI9510,The Love Hypothesis,Ali Hazelwood,21-12-2024,05-01-2025,05-01-2025,Returned,, NA ,Star342
+PES2UG24CS1268,The Fault in Our Stars,John Green,21-12-2024,05-01-2025,05-01-2025,Returned,, NA ,W9eH4p
+PES2UG24EC5294,The ABC Murders,Agatha Christie,24-12-2024,08-01-2025,08-01-2025,Returned,, NA ,cT7mZ6
+PES2UG24CS3071,Beach Read,Emily Henry,25-12-2024,09-01-2025,10-01-2025,Returned Late,10, Paid ,J3xV8r
+PES2UG24AI4170,Inferno,Dan Brown,25-12-2024,09-01-2025,09-01-2025,Returned,, NA ,yP6sB2
+PES2UG24EC4170,Twisted Hate,Ana Huang,26-12-2024,10-01-2025,11-01-2025,Returned Late,Rs.10, Paid ,F8qL1d
+PES2UG24CS2546,The Unhoneymooners,Christina Lauren,26-12-2024,10-01-2025,,Lost,Rs.740, Paid ,uK4rC7
+PES2UG25AI2546,The Seven Husbands of Evelyn Hugo,Taylor Jenkins Reid,30-12-2024,14-01-2025,14-01-2025,Returned,, NA ,Q5nD9g
+PES2UG25CS1034,Twisted Love,Ana Huang,30-12-2024,14-01-2025,14-01-2025,Returned ,, NA ,A9tX4p
+PES2UG24AI9510,Verity,Colleen Hoover,21-11-2025,06-12-2025,,Lost,Rs.700,Paid,Star342
+PES2UG24AI9510,Inferno,Dan Brown,28-11-2025,13-12-2025,,Issued,,,Star342
+PES2UG24AI6666,Inferno,Dan Brown,21-11-2025,06-12-2025,,Overdue,Rs.70,Due,tv8DlA
