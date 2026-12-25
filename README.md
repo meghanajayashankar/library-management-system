@@ -148,4 +148,3 @@ Created as a **Semester 1 Jackfruit Python Project** to practise Python
 programming, GUI development, file handling and implementing a basic
 real-world management workflow.
 
-------------------------------------------------------------------------
